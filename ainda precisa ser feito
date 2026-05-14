@@ -1,0 +1,5 @@
+backend em Node.js + Express;
+banco PostgreSQL/MySQL;
+API REST;
+autenticação JWT;
+sincronização real entre Clínica A e B.
